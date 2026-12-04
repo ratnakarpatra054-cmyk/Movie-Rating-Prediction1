@@ -4,7 +4,6 @@ Project Overview
 
 This project aims to predict movie ratings using Machine Learning techniques in Python. It analyzes movie-related information such as genre, director, actors, duration, release year, and number of votes to estimate a movie's rating.
 
-This project was developed as part of the Afame Technologies Data Science Internship.
 
 Objectives
 
